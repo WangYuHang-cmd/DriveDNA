@@ -86,6 +86,7 @@ The main driver-disjoint split is **212 train / 45 val / 45 test**, plus a **53-
 | DriveDNA (signals, features, embeddings, splits, forward video) | [HenryYHW/DriveDNA](https://huggingface.co/datasets/HenryYHW/DriveDNA) | gated, granted on request |
 | DriveDNA-Sample (small) | [HenryYHW/DriveDNA-Sample](https://huggingface.co/datasets/HenryYHW/DriveDNA-Sample) | open after accepting the terms (automatic approval) |
 | DriveDNA-Controlled (14 drivers, one car, same format) | [HenryYHW/DriveDNA-Controlled](https://huggingface.co/datasets/HenryYHW/DriveDNA-Controlled) | gated, granted on request |
+| DriveDNA-GPS (trimmed GPS tracks of every drive, aligned to the released tables) | [HenryYHW/DriveDNA-GPS](https://huggingface.co/datasets/HenryYHW/DriveDNA-GPS) | gated, granted on request |
 | Trained checkpoints (47 files, 162 MB) | [HenryYHW/DriveDNA-models](https://huggingface.co/HenryYHW/DriveDNA-models) | gated, granted on request |
 
 ## 📌 Frozen versions
